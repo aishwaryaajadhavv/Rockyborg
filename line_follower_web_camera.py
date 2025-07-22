@@ -1,4 +1,3 @@
-
 import cv2
 import numpy as np
 import time
@@ -50,7 +49,7 @@ try:
         roi = binary[HEIGHT - ROI_HEIGHT:, :]
 
         # Optional: crop center region (wider for curves)
-        center_band_width = WIDTH // 2     # Widened for better curve tracking
+        center_band_width = WIDTH // 2  # Widened for better curve tracking
         x_start = WIDTH // 2 - center_band_width // 2
         x_end = WIDTH // 2 + center_band_width // 2
         roi_mask = np.zeros_like(roi)
@@ -90,7 +89,7 @@ try:
                     cv2.drawContours(frame[HEIGHT - ROI_HEIGHT:], [largest], -1, (0, 0, 255), 2)
                     cv2.circle(frame, (smoothed_cx, cy), 5, (0, 255, 0), -1)
                     cv2.line(frame, (WIDTH // 2, 0), (WIDTH // 2, HEIGHT), (255, 0, 0), 1)
-        
+
         if not found_line:
             if last_seen_time is None:
                 last_seen_time = current_time
