@@ -11,8 +11,8 @@ HEIGHT = 240
 ROI_HEIGHT = 80
 STEERING_GAIN = 2.0
 FORWARD_SPEED = 0.3
-LINE_LOST_TIMEOUT = 1.0          # Shortened for more responsive stop
-SMOOTHING_WINDOW = 5             # Number of previous centroids to average
+LINE_LOST_TIMEOUT = 1.0
+SMOOTHING_WINDOW = 5
 
 # ==== RockyBorg Init ====
 RB = RockyBorg()
