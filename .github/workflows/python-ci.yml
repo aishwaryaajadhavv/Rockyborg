@@ -26,4 +26,4 @@ jobs:
 
       - name: Run flake8 linter
         run: |
-          flake8 latest.py --max-line-length=120
+          flake8 line_follower_pi_camera.py --max-line-length=120
