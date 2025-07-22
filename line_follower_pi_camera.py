@@ -9,14 +9,14 @@ from RockyBorg import RockyBorg
 # Constants
 HEIGHT = 640
 WIDTH = 640
-ROI_HEIGHT = 150            #Increased to better detect curves
+ROI_HEIGHT = 150            # Increased to better detect curves
 STEERING_GAIN = 0.9         # More aggressive for sharp turns
 FORWARD_SPEED = 0.28        # Increased base speed
 MIN_SPEED = 0.19            # Minimum speed to avoid stalling
 LINE_LOST_TIMEOUT = 1.0
 SMOOTHING_WINDOW = 3        # Faster reaction to curves
 
-#RockyBorg Initialization
+# RockyBorg Initialization
 RB = RockyBorg()
 RB.Init()
 RB.SetServoPosition(0.09)  # Calibrated neutral trim
